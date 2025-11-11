@@ -1,0 +1,20 @@
+.root {
+  height: 100vh;
+}
+
+.header {}
+
+.body {
+  flex-grow: 1;
+}
+
+.total {
+  position: sticky;
+  bottom: 0;
+  justify-self: end;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+}

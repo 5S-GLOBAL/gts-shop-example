@@ -1,0 +1,30 @@
+.root {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: min-content 1fr;
+  width: 100%;
+  gap: var(--mantine-spacing-md);
+}
+
+.top {
+  width: 100%;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--mantine-spacing-xl);
+}
+
+.left {
+  position: sticky;
+  top: var(--mantine-spacing-md);
+  flex-grow: 0;
+  flex-shrink: 0;
+  width: rem(280);
+}
+
+.body {
+  flex-grow: 1;
+}

@@ -1,0 +1,8 @@
+.root {}
+
+.cart {
+  position: sticky;
+  bottom: 0;
+  margin-top: var(--mantine-spacing-md);
+  padding: var(--mantine-spacing-md) 0;
+}

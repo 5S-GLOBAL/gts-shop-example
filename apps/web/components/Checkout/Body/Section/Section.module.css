@@ -1,0 +1,24 @@
+@media (max-width: rem(860)) {
+  .root {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    row-gap: var(--mantine-spacing-md);
+
+    & > *:first-child {
+      justify-self: start;
+    }
+  }
+}
+
+@media (min-width: rem(860)) {
+  .root {
+    display: grid;
+    grid-template-columns: rem(124) 1fr;
+    column-gap: rem(48);
+
+    & > *:first-child {
+      justify-self: end;
+    }
+  }
+}

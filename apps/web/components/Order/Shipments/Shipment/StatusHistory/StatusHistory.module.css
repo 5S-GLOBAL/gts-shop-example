@@ -1,0 +1,14 @@
+.root {}
+
+.steps {
+  align-items: flex-start;
+}
+
+.step {
+  flex-direction: column;
+  gap: var(--mantine-spacing-xs);
+}
+
+.separator {
+  margin: var(--mantine-spacing-sm) 0;
+}

@@ -1,0 +1,16 @@
+.root {
+  overflow: hidden;
+}
+
+.badge {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  border: 1px solid var(--mantine-color-gray-6);
+  font-size: var(--mantine-font-size-xs);
+  border-radius: var(--mantine-radius-sm);
+  padding: 0 rem(4);
+  font-weight: 500;
+  color: var(--mantine-color-dimmed);
+}

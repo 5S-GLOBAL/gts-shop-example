@@ -1,0 +1,54 @@
+name: 'web-release'
+
+on:
+  workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+# This workflow will trigger on each push to the `release` branch to create or update a GitHub release, build your app, and upload the artifacts to the release.
+jobs:
+  build-and-push:
+    environment:
+      name: Production
+
+    permissions:
+      contents: read
+      packages: write
+
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to the Container registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.repository_owner }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=ref,event=branch,prefix=site/
+
+      - name: Build and push Docker image for Site project
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: apps/web/Dockerfile
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          build-args: |
+            NEXT_PUBLIC_SITE_URL=${{ vars.SITE_URL }}
+            NEXT_PUBLIC_TYPESENSE_SCHEME=${{ vars.TYPESENSE_SCHEME }}
+            NEXT_PUBLIC_TYPESENSE_HOST=${{ vars.TYPESENSE_HOST }}
+            NEXT_PUBLIC_TYPESENSE_PORT=${{ vars.TYPESENSE_PORT }}
+            NEXT_PUBLIC_TYPESENSE_KEY=${{ secrets.TYPESENSE_KEY }}
+            NEXT_PUBLIC_CDN_URL=${{ vars.CDN_URL }}
+            NEXT_PUBLIC_DADATA_TOKEN=${{ secrets.DADATA_TOKEN }}

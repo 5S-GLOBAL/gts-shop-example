@@ -1,0 +1,8 @@
+.root {
+  display: flex;
+  padding: 0 var(--mantine-spacing-sm);
+}
+
+.price {}
+
+.actions {}

@@ -1,0 +1,10 @@
+.root {
+  height: calc(100vh - 90px);
+  margin: 0 var(--mantine-spacing-md);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-xl);
+}

@@ -1,0 +1,27 @@
+@media (min-width: rem(860)) {
+  .root {
+    height: 100vh;
+  }
+
+  .header {
+    padding: var(--mantine-spacing-xl) rem(48) 0;
+  }
+
+  .body {
+    padding: 0 rem(48);
+  }
+}
+
+@media (max-width: rem(860)) {
+  .root {
+    height: 100dvh;
+  }
+
+  .header {
+    padding: var(--mantine-spacing-md) var(--mantine-spacing-xl) 0;
+  }
+
+  .body {
+    padding: 0 var(--mantine-spacing-xl);
+  }
+}

@@ -1,0 +1,60 @@
+.root {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto min-content min-content max-content;
+  grid-template-areas:
+  "images"
+  "price"
+  "options"
+  "name";
+  /* row-gap: var(--mantine-spacing-xs); */
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: rem(4);
+  transition: box-shadow 0.1s linear;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: var(--mantine-shadow-md);
+  }
+}
+
+.images {
+  position: relative;
+  grid-area: images;
+  aspect-ratio: 1;
+  padding: var(--mantine-spacing-md);
+  overflow: hidden;
+
+  & img {
+    padding: var(--mantine-spacing-lg);
+    object-fit: contain;
+  }
+}
+
+.name {
+  grid-area: name;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: var(--mantine-spacing-xs) var(--mantine-spacing-sm) var(--mantine-spacing-sm);
+}
+
+.options {
+  grid-area: options;
+  height: rem(22);
+  padding: 0 var(--mantine-spacing-sm);
+  overflow: hidden;
+}
+
+.price {
+  grid-area: price;
+}
+
+.discount {
+  position: absolute;
+  top: -1;
+  right: -1;
+  background-color: var(--mantine-color-red-6);
+  color: var(--mantine-color-white);
+  padding: 0 rem(6);
+}

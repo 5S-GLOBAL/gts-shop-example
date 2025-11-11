@@ -1,0 +1,36 @@
+.root {}
+
+.description {
+  p {
+    white-space: pre-line;
+  }
+}
+
+.properties {
+  @media (min-width: rem(860)) {
+    width: 70%;
+  }
+}
+
+.property {
+  p {
+    line-height: 1.2;
+  }
+
+  p:first-child {
+    white-space: nowrap;
+  }
+
+  p:last-child {
+    max-width: 50%;
+  }
+}
+
+.divider {
+  flex-grow: 1;
+  align-self: flex-end;
+  min-width: rem(96);
+  height: 100%;
+  border-bottom: 1px dashed var(--mantine-color-default-border);
+  margin-bottom: rem(4);
+}

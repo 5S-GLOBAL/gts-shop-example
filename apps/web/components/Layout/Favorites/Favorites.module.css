@@ -1,0 +1,9 @@
+.root {
+  svg {
+    transition: all 0.2s linear;
+  }
+
+  &:hover svg {
+    color: var(--mantine-color-red-6);
+  }
+}

@@ -1,0 +1,10 @@
+.root {}
+
+.radio {
+  /* align-self: center; */
+  margin-top: rem(4);
+}
+
+.section {
+  margin-top: var(--mantine-spacing-xl);
+}

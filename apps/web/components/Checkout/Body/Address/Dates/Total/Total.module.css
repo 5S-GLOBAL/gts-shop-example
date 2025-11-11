@@ -1,0 +1,18 @@
+.root {
+  /* padding: var(--mantine-spacing-xl) var(--mantine-spacing-xl); */
+  @media (max-width: rem(860)) {
+    width: 100%;
+  }
+
+  @media (min-width: rem(860)) {
+    width: 50%;
+  }
+}
+
+.divider {
+  flex-grow: 1;
+  align-self: flex-end;
+  height: 100%;
+  border-bottom: 1px dashed var(--mantine-color-default-border);
+  margin-bottom: rem(4);
+}

@@ -1,0 +1,15 @@
+.root {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  right: 0;
+  top: 0;
+  width: rem(20);
+  height: rem(20);
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 600;
+  border-radius: rem(10);
+  color: var(--mantine-color-white);
+  background-color: var(--mantine-color-red-6);
+}

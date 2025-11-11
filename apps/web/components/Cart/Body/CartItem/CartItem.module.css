@@ -1,0 +1,107 @@
+.root {
+  display: grid;
+  grid-template-columns: auto 1fr max-content;
+  grid-template-areas:
+  "image brand brand"
+  "image name price"
+  "image variation price";
+  width: 100%;
+
+  & + & {
+    border-top: 1px solid var(--mantine-color-default-border);
+    margin-top: var(--mantine-spacing-sm);
+    padding-top: var(--mantine-spacing-md);
+  }
+
+  @media (max-width: rem(860)) {
+    grid-template-rows: rem(28) min-content min-content;
+    column-gap: var(--mantine-spacing-xs);
+    row-gap: rem(4);
+  }
+
+  @media (min-width: rem(860)) {
+    grid-template-rows: rem(24) min-content min-content;
+    column-gap: var(--mantine-spacing-xl);
+  }
+
+  &:hover .control {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+.image {
+  position: relative;
+  grid-area: image;
+  height: rem(100);
+  aspect-ratio: 1;
+
+  @media (max-width: rem(860)) {
+    height: rem(90);
+
+    img {
+      padding: 0;
+      object-fit: contain;
+    }
+  }
+
+  @media (min-width: rem(860)) {
+    height: rem(100);
+
+    img {
+      padding: var(--mantine-spacing-xs);
+      object-fit: contain;
+    }
+  }
+}
+
+.price {
+  grid-area: price;
+  align-self: center;
+}
+
+.brand {
+  grid-area: brand;
+}
+
+.name {
+  grid-area: name;
+  align-self: center;
+
+  @media (max-width: rem(860)) {
+    & p {
+      line-height: 1.2;
+    }
+  }
+
+  @media (min-width: rem(860)) {
+    & p {
+      line-height: 1.4;
+    }
+  }
+}
+
+.variation {
+  grid-area: variation;
+}
+
+.badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.control {
+  transition: all 0.2s linear;
+
+  @media (max-width: rem(860)) {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @media (min-width: rem(860)) {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

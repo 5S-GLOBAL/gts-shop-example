@@ -1,0 +1,18 @@
+.root {
+  @media (max-width: rem(840)) {
+    width: 100%;
+  }
+
+  @media (min-width: rem(840)) {
+    width: rem(320);
+  }
+}
+
+.divider {
+  flex-grow: 1;
+  align-self: flex-end;
+  min-width: rem(96);
+  height: 100%;
+  border-bottom: 1px dashed var(--mantine-color-default-border);
+  margin-bottom: rem(4);
+}

@@ -1,0 +1,33 @@
+.root {
+  display: grid;
+  grid-template-columns: min-content 1fr;
+  grid-template-rows: auto;
+  grid-template-areas:
+    "icon label"
+    "icon value";
+  align-items: center;
+  column-gap: var(--mantine-spacing-xs);
+  padding: var(--mantine-spacing-xs) var(--mantine-spacing-md);
+  border: 1px solid var(--mantine-color-black);
+  border-radius: var(--mantine-radius-sm);
+  cursor: pointer;
+}
+
+.icon {
+  grid-area: icon;
+  align-self: center;
+  justify-self: center;
+}
+
+.label {
+  grid-area: label;
+  text-transform: uppercase;
+  justify-self: end;
+}
+
+.value {
+  grid-area: value;
+  font-size: var(--mantine-font-size-xl);
+  font-weight: 600;
+  justify-self: end;
+}

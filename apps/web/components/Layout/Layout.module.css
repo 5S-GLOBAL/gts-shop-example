@@ -1,0 +1,6 @@
+.root {
+  display: grid;
+  grid-template-rows: min-content 1fr min-content;
+  row-gap: var(--mantine-spacing-xl);
+  min-height: 100vh;
+}

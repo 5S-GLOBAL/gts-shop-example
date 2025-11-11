@@ -1,0 +1,8 @@
+.root {
+  color: var(--mantine-color-dimmed);
+  gap: var(--mantine-spacing-xs);
+}
+
+.separator {
+  margin: 0;
+}

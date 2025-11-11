@@ -1,0 +1,18 @@
+.root {
+  position: relative;
+  padding: var(--mantine-spacing-md) 0;
+  background-color: var(--mantine-color-white);
+}
+
+.search {
+  width: 100%;
+}
+
+.filters {
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+
+  & > * {
+    flex-shrink: 0;
+  }
+}

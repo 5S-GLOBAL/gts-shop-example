@@ -1,0 +1,10 @@
+.root {}
+
+.divider {
+  flex-grow: 1;
+  align-self: flex-end;
+  min-width: rem(96);
+  height: 100%;
+  border-bottom: 1px dashed var(--mantine-color-default-border);
+  margin-bottom: rem(4);
+}

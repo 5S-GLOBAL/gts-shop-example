@@ -1,0 +1,54 @@
+.root {
+  display: grid;
+  grid-template-columns: auto 1fr max-content;
+  grid-template-rows: rem(24) min-content min-content;
+  grid-template-areas:
+  "image brand brand"
+  "image name price"
+  "image variation price";
+  column-gap: var(--mantine-spacing-xl);
+  width: 100%;
+
+  & + & {
+    border-top: 1px solid var(--mantine-color-default-border);
+    margin-top: var(--mantine-spacing-sm);
+    padding-top: var(--mantine-spacing-md);
+  }
+}
+
+.image {
+  position: relative;
+  grid-area: image;
+  height: rem(100);
+  aspect-ratio: 1;
+
+  img {
+    padding: var(--mantine-spacing-xs);
+    object-fit: contain;
+  }
+}
+
+.price {
+  grid-area: price;
+  align-self: center;
+}
+
+.brand {
+  grid-area: brand;
+}
+
+.name {
+  grid-area: name;
+  align-self: center;
+}
+
+.variation {
+  grid-area: variation;
+}
+
+.badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: 1;
+}

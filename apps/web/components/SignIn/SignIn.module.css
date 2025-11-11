@@ -1,0 +1,18 @@
+.root {
+  height: 100vh;
+  padding: var(--mantine-spacing-md);
+  box-sizing: border-box;
+}
+
+.body {
+  align-self: center;
+}
+
+.footer {
+  align-self: center;
+  width: 80%;
+
+  a {
+    text-decoration: underline;
+  }
+}

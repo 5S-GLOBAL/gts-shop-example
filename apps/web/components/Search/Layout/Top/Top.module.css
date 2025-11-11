@@ -1,0 +1,5 @@
+.root {}
+
+.breadcrumbs {
+  color: var(--mantine-color-dimmed);
+}

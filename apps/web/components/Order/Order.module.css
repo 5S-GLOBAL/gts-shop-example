@@ -1,0 +1,32 @@
+@media (max-width: rem(860)) {
+  .root {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mantine-spacing-xl);
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+
+@media (min-width: rem(860)) {
+  .root {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--mantine-spacing-xl);
+  }
+
+  .body {
+    flex-grow: 1;
+  }
+
+  .right {
+    position: sticky;
+    top: rem(48);
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: rem(380);
+  }
+}

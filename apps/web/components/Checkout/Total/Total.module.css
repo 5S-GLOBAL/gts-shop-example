@@ -1,0 +1,13 @@
+.root {
+  padding: var(--mantine-spacing-xl) var(--mantine-spacing-xl);
+  background-color: var(--mantine-color-gray-0);
+  border-radius: var(--mantine-radius-md);
+}
+
+.divider {
+  flex-grow: 1;
+  align-self: flex-end;
+  height: 100%;
+  border-bottom: 1px dashed var(--mantine-color-default-border);
+  margin-bottom: rem(4);
+}

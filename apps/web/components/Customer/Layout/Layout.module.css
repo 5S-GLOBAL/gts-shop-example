@@ -1,0 +1,42 @@
+@media (max-width: rem(860)) {
+  .root {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: var(--mantine-spacing-md);
+    overflow: hidden;
+  }
+
+  .left {}
+}
+
+@media (min-width: rem(860)) {
+  .root {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    padding-top: rem(24);
+    padding-bottom: rem(48);
+    gap: var(--mantine-spacing-md);
+  }
+
+  .left {
+    position: sticky;
+    top: rem(24);
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: rem(280);
+  }
+
+  .right {
+    position: sticky;
+    top: var(--mantine-spacing-xl);
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: rem(420);
+  }
+
+  .body {
+    width: 100%;
+  }
+}

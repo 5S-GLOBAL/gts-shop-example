@@ -1,0 +1,22 @@
+.root {
+  a {
+    position: relative;
+
+    &:after {
+      visibility: hidden;
+      position: absolute;
+      display: block;
+      content: '';
+      width: 100%;
+      height: rem(2);
+      bottom: -12px;
+      background-color: var(--mantine-color-black);
+    }
+
+    &:hover {
+      &:after {
+        visibility: visible;
+      }
+    }
+  }
+}

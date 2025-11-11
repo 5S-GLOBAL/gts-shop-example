@@ -1,0 +1,18 @@
+.root {}
+
+.item {
+  position: relative;
+  width: rem(90);
+  height: rem(90);
+  border: 1px solid var(--mantine-color-default-border);
+
+  img {
+    padding: var(--mantine-spacing-xs);
+  }
+}
+
+.badge {
+  position: absolute;
+  bottom: 0;
+  right: -6;
+}

@@ -1,0 +1,13 @@
+.root {
+  display: grid;
+  grid-template-rows: max-content 1fr;
+  height: 100vh;
+  padding: var(--mantine-spacing-md);
+  box-sizing: border-box;
+}
+
+.body {
+  align-self: center;
+  justify-self: center;
+  width: 80%;
+}

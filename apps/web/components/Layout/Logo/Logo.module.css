@@ -1,0 +1,14 @@
+.root {
+  position: relative;
+  display: inline-flex;
+
+  @media (max-width: rem(860)) {
+    width: rem(50);
+    height: rem(50);
+  }
+
+  @media (min-width: rem(860)) {
+    width: rem(60);
+    height: rem(60);
+  }
+}

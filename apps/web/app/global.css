@@ -1,0 +1,18 @@
+:root {
+  --header-height: rem(90px);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+
+  &:hover {
+    text-decoration: none !important;
+  }
+}
+
+@media (max-width: 860px) {
+  input {
+    font-size: 16px !important;
+  }
+}

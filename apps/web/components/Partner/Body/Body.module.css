@@ -1,0 +1,23 @@
+@media (max-width: rem(840)) {
+  .root {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content max-content;
+    grid-row-gap: var(--mantine-spacing-xl);
+    align-items: start;
+  }
+}
+
+@media (min-width: rem(840)) {
+  .root {
+    display: grid;
+    grid-template-columns: 1fr max-content;
+    grid-column-gap: var(--mantine-spacing-xl);
+    align-items: start;
+  }
+
+  .info {
+    position: sticky;
+    top: var(--mantine-spacing-xl);
+  }
+}

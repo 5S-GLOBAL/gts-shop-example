@@ -1,0 +1,31 @@
+{
+  "name": "@shop/eslint-config",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "release": "release-it"
+  },
+  "release-it": {
+    "git": false
+  },
+  "exports": {
+    "./react-js": "./react.js",
+    "./next-js": "./next.js",
+    "./react-internal": "./react-internal.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@next/eslint-plugin-next": "^15.1.6",
+    "@shop/typescript-config": "*",
+    "eslint": "^9.20.1",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-plugin-i18next": "^6.1.2",
+    "eslint-plugin-prettier": "^5.2.3",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.18",
+    "globals": "^16.3.0",
+    "typescript-eslint": "^8.24.1"
+  }
+}

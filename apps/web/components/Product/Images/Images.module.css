@@ -1,0 +1,23 @@
+.root {}
+
+.images {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.image {
+  flex-shrink: 0;
+  position: relative;
+  width: 50%;
+  gap: 0;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+
+  & img {
+    padding: var(--mantine-spacing-xl);
+    object-fit: contain;
+  }
+}

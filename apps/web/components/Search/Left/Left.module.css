@@ -1,0 +1,39 @@
+.root {}
+
+.item {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: var(--mantine-spacing-md);
+  align-items: center;
+  color: var(--mantine-color-black);
+  font-size: var(--mantine-font-size-md);
+  font-weight: 500;
+  padding: rem(4) var(--mantine-spacing-xs);
+  border-radius: var(--mantine-radius-sm);
+  transition: all 0.1s linear;
+
+  &:hover:not(.active) {
+    background-color: var(--mantine-color-gray-1);
+  }
+}
+
+.active {
+  font-weight: 600;
+  background-color: var(--mantine-color-black);
+  color: var(--mantine-color-white);
+}
+
+.selected {
+  &:after {
+    position: absolute;
+    display: block;
+    content: '';
+    width: rem(8);
+    height: rem(8);
+    right: calc(var(--mantine-spacing-sm));
+    border-radius: rem(4);
+    background-color: var(--mantine-color-black);
+  }
+}

@@ -1,0 +1,13 @@
+@media (max-width: rem(860)) {
+  .root {
+    width: 100%;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: rem(860)) {
+  .root {
+    max-width: rem(520);
+    min-width: rem(420);
+  }
+}

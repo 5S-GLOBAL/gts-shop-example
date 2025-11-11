@@ -1,0 +1,414 @@
+[
+    {
+        "__position": 0,
+        "id": "68d01d4a59602f0c219e588b",
+        "created_at": 1758453194,
+        "updated_at": 1758453194,
+        "name": "Парфюмерная вода Nina Ricci L'Air du Temps",
+        "description": "Почувствуйте непреходящее очарование туалетной воды Nina Ricci L'Air du Temps. Этот культовый аромат, выпущенный в 1948 году, пленит завораживающей смесью цветочных и древесных нот.  Верхние ноты бергамота, персика, розового дерева, нероли, розы центифолии и гвоздики переходят в сердце композиции из гардении, жасмина, майской розы, иланг-иланга, орхидеи, лилии, гвоздики и ириса. Основные ноты сохраняются амброй, мускусом, ветивером, бензоином, кедром, дубовым мхом, сандалом и кардамоном. Этот пленительный аромат, созданный для искушенной женщины, воплощает в себе элегантность и утонченность.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/681095d45894bf0dddbb30d8/file/f94a20f3c68650093d140336191514bd.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/681095d45894bf0dddbb30dd/file/3845b7ae117481d7b230ae47a123ffcb.jpg"
+        ],
+        "brand": {
+            "tag": "nina-ricci",
+            "name": "Nina Ricci"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Toilette"
+        ],
+        "categories": [
+            "Eau De Toilette"
+        ],
+        "price": {
+            "amount": 38.55,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 45.98,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "95",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 1,
+        "id": "68d01f3b59602f0c219e5b88",
+        "created_at": 1758453224,
+        "updated_at": 1758453224,
+        "name": "Givenchy Gentleman Boisee",
+        "description": "Окунитесь в утончённый шарм туалетной воды Givenchy Gentleman Boisee EDP. Этот роскошный аромат, выпущенный в 2020 году, воплощает в себе современную элегантность и сложность. Он открывается бодрящими нотами черного перца, кориандра и герани, сразу же очаровывая своей теплотой и жизненной силой. Сердце аромата раскрывает гармоничное сочетание ириса, кедра и какао-бобов, создавая захватывающий и успокаивающий шлейф. По мере развития аромата на переднем плане появляются базовые ноты сандалового дерева, пачули и древесного аккорда, оставляя неизгладимое впечатление о земле и изысканности. Gentleman Boisee – это тщательно скомпонованный аромат, созданный для искушённого мужчины, который ценит качественные духи. Эта древесно-пряная композиция непременно добавит любой ситуации изысканности.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a5d1a70e628cbba8ed47/file/2706c2806c57955cdb37aced197d129d.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a5d2a70e628cbba8ed49/file/b7dffea3a39d1e16b3373de7c6cdf455.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a5d2a70e628cbba8ed4c/file/7e3300f6a90e12a836c18411dd9fbc7b.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a5d3a70e628cbba8ed4e/file/b92580439918f139c8abdbb1e311bba9.jpg"
+        ],
+        "brand": {
+            "tag": "givenchy",
+            "name": "Givenchy"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 52.95,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 63.15,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "male",
+        "sizes": [
+            {
+                "value": "100",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 2,
+        "id": "68d01f5159602f0c219e5dde",
+        "created_at": 1758453227,
+        "updated_at": 1758453227,
+        "name": "Dior Мисс Диор EDP Духи (Женские)",
+        "description": "Почувствуйте чарующее очарование Мисс Диор, роскошных духов от Dior. Этот изысканный амброво-цветочный аромат раскрывается свежим итальянским мандарином, пробуждая чувства. Романтическое сердце из болгарской розы, турецкой розы и египетского жасмина создает пышный цветочный букет элегантности. База из пачули и мускуса добавляет теплоты и загадки, делая этот аромат бесценным для леди. Мисс Диор - это больше чем аромат; это заявка на стиль и грацию.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a636a70e628cbba8ee42/file/310b40d8e09934453031b7a91131bf85.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a636a70e628cbba8ee43/file/425a961a9511bfcef54d78a40f2eeb50.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a637a70e628cbba8ee44/file/d2486479c25755990bae29d7491f9448.jpg"
+        ],
+        "brand": {
+            "tag": "dior",
+            "name": "Dior"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 81.95,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 97.73,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "50",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 3,
+        "id": "6810a63fa70e628cbba8ee53",
+        "created_at": 1758453227,
+        "updated_at": 1758453227,
+        "name": "Dior J'adore l'Or 2023",
+        "description": "Окунитесь в чарующий аромат Dior J'adore l'Or 2023, роскошную цветочную парфюмерную воду для женщин. Выпущенный в 2023 году, этот изысканный парфюм воплощает элегантность и утонченность. Завораживающий аромат раскрывается сладким жасмином и свежей фрезией. По мере развития, пудровый фиалковый оттенок гармонирует с нежным ландышем, кульминацией которого является неизменный шарм розы. J'adore l'Or 2023 передает сущность женственности, идеально подходящую для любого случая.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a63fa70e628cbba8ee52/file/89fae4bf42ba6cd4367028da5b919db0.jpg"
+        ],
+        "brand": {
+            "tag": "dior",
+            "name": "Dior"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 116.29,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 138.7,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "50",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 4,
+        "id": "68d01f4859602f0c219e5ced",
+        "created_at": 1758453242,
+        "updated_at": 1758453242,
+        "name": "Yves Saint Laurent Libre L'Absolu Platine",
+        "description": "Ознакомьтесь с чарующим очарованием Yves Saint Laurent Libre L'Absolu Platine, завораживающим амброво-цветочным ароматом для женщин, выпущенным в 2023 году. Этот изысканный и яркий аромат открывается свежей смесью альдегидов, бергамота и мандарина, пробуждая чувства. Сердце аромата раскрывается гармоничным цветочным букетом лаванды, голубой лаванды и апельсинового цвета, излучая элегантность. Базовые ноты ванили и амбры придают теплый, чувственный финал, оставляя неизгладимое впечатление. Этот прекрасный парфюмированный одеколон, созданный известным моденным домом, воплощает в себе вечную роскошь и шик.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a92da70e628cbba8f450/file/c703e908bac32dd5bb8d01d51c7aa067.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a92ea70e628cbba8f451/file/d37fe7a09967218cfca522862f6bb00c.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a92ea70e628cbba8f452/file/d9360db54d55127902a9c8bd9d397061.jpg"
+        ],
+        "brand": {
+            "tag": "yves-saint-laurent",
+            "name": "Yves Saint Laurent"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 81.86,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 97.63,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "50",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 5,
+        "id": "68d01f6359602f0c219e5fcb",
+        "created_at": 1758453242,
+        "updated_at": 1758453242,
+        "name": "Giorgio Armani My Way Nectar",
+        "description": "Откройте для себя чарующее очарование духов Giorgio Armani My Way Nectar, роскошной женской туалетной воды, выпущенной в 2024 году. Эта великолепная туалетная вода — это воплощение женской элегантности и утонченности, предлагающая уникальный ольфакторный опыт, который непременно произведёт неизгладимое впечатление. Наполненный ароматами семейства цветочных и фруктовых направлений, My Way Nectar открывается гармоничным сочетанием верхних нот: хрустящей груши, сладкого апельсинового цвета и освежающего бергамота. Эта восхитительная композиция сменяется завораживающим сердцем из пышного фиалкового листа, соблазнительной туберозы и опьяняющей жасмина. Композиция завершается тёплым и чувственным шлейфом из кедра, белого мускуса и бурбонской ванили, который оставляет неизгладимое очарование. Ощутите умопомрачительное очарование Giorgio Armani My Way Nectar — дань уважения современной и уверенной в себе женщине.  Объедините сладкий нектар жизни с этим элегантным ароматом, созданным не только для приятного запаха, но и для того, чтобы заявить о себе.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a932a70e628cbba8f45a/file/fb4d1ac91f1a495d0b627be66157cae0.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a933a70e628cbba8f45b/file/757d9039c13d77e5ae38efe37e4312ff.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a934a70e628cbba8f45c/file/9821f2c51471ddee7463d1c0831e48af.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810a935a70e628cbba8f45d/file/b0d2ce188448cc278144f9eaa1b4a68f.jpg"
+        ],
+        "brand": {
+            "tag": "giorgio-armani",
+            "name": "Giorgio Armani"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 85.12,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 101.52,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "90",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 6,
+        "id": "68d01f3459602f0c219e5ab5",
+        "created_at": 1758453246,
+        "updated_at": 1758453246,
+        "name": "Moschino Toy 2 Bubble Gum",
+        "description": "Погрузитесь в игривое очарование туалетной воды Moschino Toy 2 Bubble Gum. Этот яркий аромат, выпущенный в 2021 году, воплощает в себе сущность женственности и радости. Ощутите чарующий симфонию из карамелизированных фруктов, горького апельсина и лимона в верхних нотах, за которыми следует игривое сердце из жевательной резинки, болгарской розы, черники и персика, усиленные теплом корицы, имбиря и цветков персика. Базовые ноты амброксана, мускуса и кедра обеспечивают стойкий древесный шлейф, делая этот аромат универсальным выбором для любого случая.  Воплотите в себе уверенность и индивидуальность с Moschino Toy 2 Bubble Gum, идеально подходящей для современной, энергичной женщины.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810aa04a70e628cbba8f5ee/file/67991fce2ac480f058ee975c78b01298.jpg"
+        ],
+        "brand": {
+            "tag": "moschino",
+            "name": "Moschino"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Toilette"
+        ],
+        "categories": [
+            "Eau De Toilette"
+        ],
+        "price": {
+            "amount": 24.05,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 28.68,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "50",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    },
+    {
+        "__position": 7,
+        "id": "68d01f6459602f0c219e5fef",
+        "created_at": 1758453251,
+        "updated_at": 1758453251,
+        "name": "Hugo Boss Alive Absolu EDP Spray",
+        "description": "Представляем завораживающий аромат Hugo Boss Alive Absolu, женский парфюм, выпущенный в 2024 году. Этот изысканный парфюм Eau de Parfum (EDP) идеально подходит для тех, кто ценит утонченность и очарование. Это захватывающий цветочный древесно-мускусный аромат с уникальным сочетанием нот, которые оставляют неизгладимое впечатление. Верхние ноты включают смелый и интригующий шлейф кожи, создавая первоначальный аромат, который одновременно силен и заманчив. По мере раскрытия аромата появляются средние ноты пачули, добавляющие богатую и земную глубину, которая идеально уравновешивает композицию. В конечном счете, базовые ноты ванили обеспечивают теплый и уютный финал, оставляя след сладости, который сохраняется на протяжении всего дня. Этот изысканный аромат является свидетельством мастерства Hugo Boss в моде и празднеством вечной элегантности. Идеально подходит для женщин, которые ценят высококачественные ароматы, которые подчеркивают их естественную прелесть и грацию.",
+        "images": [
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810aaf3a70e628cbba8f7d1/file/6156a8a9b8b43b1e8955bd487cbe2f5e.jpg",
+            "https://gts-core-prod-images.fra1.cdn.digitaloceanspaces.com/image/6810aaf4a70e628cbba8f7d2/file/d5413ee19991460cb643e04ae25a1bad.jpg"
+        ],
+        "brand": {
+            "tag": "hugo-boss",
+            "name": "Hugo Boss"
+        },
+        "categories.lvl0": [
+            "Health & Beauty"
+        ],
+        "categories.lvl1": [
+            "Health & Beauty > Fragrance"
+        ],
+        "categories.lvl2": [
+            "Health & Beauty > Fragrance > Perfume & Cologne"
+        ],
+        "categories.lvl3": [
+            "Health & Beauty > Fragrance > Perfume & Cologne > Eau De Parfum"
+        ],
+        "categories": [
+            "Eau De Parfum"
+        ],
+        "price": {
+            "amount": 56.94,
+            "currency": "EUR"
+        },
+        "price_street": {
+            "amount": 67.91,
+            "currency": "EUR"
+        },
+        "price_history": {
+            "trend": "neutral"
+        },
+        "gender": "female",
+        "sizes": [
+            {
+                "value": "30",
+                "unit": "ml"
+            }
+        ],
+        "colors": [],
+        "seasons": []
+    }
+]

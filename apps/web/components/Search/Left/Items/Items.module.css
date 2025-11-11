@@ -1,0 +1,29 @@
+.root {
+  padding-left: rem(4);
+}
+
+.item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--mantine-spacing-md);
+  font-size: var(--mantine-font-size-sm);
+  color: var(--mantine-color-black);
+  border-radius: var(--mantine-radius-sm);
+  transition: all 0.1s linear;
+  padding: rem(4) rem(6);
+
+  &:hover:not(.active) {
+    background-color: var(--mantine-color-gray-1);
+  }
+}
+
+.active {
+  font-weight: 600;
+  background-color: var(--mantine-color-black);
+  color: var(--mantine-color-white);
+}
+
+.selected {
+  font-weight: 600;
+}

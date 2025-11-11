@@ -1,0 +1,33 @@
+.slide {
+  width: 100%;
+  aspect-ratio: 1;
+
+  & img {
+    padding: var(--mantine-spacing-md);
+    object-fit: contain;
+  }
+}
+
+.indicator {
+  width: 12px;
+  height: 4px;
+  transition: width 250ms ease;
+  background-color: var(--mantine-color-black);
+
+  &[data-active] {
+    width: 40px;
+  }
+}
+
+.control {
+  box-shadow: none;
+  border: none;
+  width: rem(42);
+  height: rem(42);
+  background: none;
+
+  & > svg {
+    width: rem(30) !important;
+    height: rem(30) !important;
+  }
+}

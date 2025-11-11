@@ -1,0 +1,9 @@
+.root {
+  @media (max-width: rem(860)) {
+    gap: rem(4);
+  }
+
+  @media (min-width: rem(860)) {
+    gap: var(--mantine-spacing-xs);
+  }
+}
